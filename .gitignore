@@ -1,0 +1,16 @@
+node_modules/
+venv/
+__pycache__/
+*.pyc
+*.db
+.env
+.env.*
+data/
+temp/
+archive/
+secrets/
+.pi/
+.vercel
+.DS_Store
+*.log
+bot.db
